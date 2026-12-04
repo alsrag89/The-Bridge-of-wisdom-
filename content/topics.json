@@ -1,0 +1,198 @@
+{
+ "start_date": "2026-12-11",
+ "rule": "topic index = (today - start_date in days) mod len(topics)",
+ "topics": [
+  {
+   "id": "about",
+   "title": "About The Bridge of Wisdom",
+   "url": "https://thebridgeofwisdom.co.uk/",
+   "facts": "Sharia consultancy and Halal certification company in Manchester. Combines sound Islamic scholarship with a practical understanding of industry and trade. Services: Sharia advisory, auditing, Halal certification. Every opinion and certificate is reviewed and approved by the Sharia and Advisory Board."
+  },
+  {
+   "id": "sharia-consultancy",
+   "title": "Sharia consultancy for companies",
+   "url": "https://thebridgeofwisdom.co.uk/services.html",
+   "facts": "Sharia contract review, Islamic finance product structuring, Sharia audit and internal supervision, Zakat calculation for businesses, training and workshops for teams. Written, referenced Sharia opinions that let businesses decide with confidence."
+  },
+  {
+   "id": "halal-certification",
+   "title": "Halal certification overview",
+   "url": "https://thebridgeofwisdom.co.uk/halal.html",
+   "facts": "Certificates for products (food and non-food), factories and production lines, restaurants and central kitchens, and slaughter facilities. Thorough audit of ingredients and processes. Certificates can be verified online by consumers."
+  },
+  {
+   "id": "certification-stages",
+   "title": "The 6 stages of Halal certification",
+   "url": "https://thebridgeofwisdom.co.uk/certification-process.html",
+   "facts": "Exactly 6 stages: 1 application, 2 quotation agreeing scope and timeline, 3 document review of ingredients, suppliers and raw-material certificates, 4 on-site audit of production, storage and hygiene, 5 Sharia and Advisory Board approval and certificate issue, 6 ongoing monitoring throughout the certificate's validity. Never say 4 steps."
+  },
+  {
+   "id": "apply-online",
+   "title": "Apply for Halal certification online",
+   "url": "https://thebridgeofwisdom.co.uk/apply.html",
+   "facts": "Apply online for Halal certification of products, a factory, a restaurant or a slaughter facility. Attach your documents and receive a written quotation and timeline."
+  },
+  {
+   "id": "sectors",
+   "title": "Sectors served",
+   "url": "https://thebridgeofwisdom.co.uk/halal.html",
+   "facts": "Food & beverage; meat & poultry; cosmetics; pharma & supplements; restaurants & hospitality; storage & logistics."
+  },
+  {
+   "id": "verify-certificate",
+   "title": "Verify a Halal certificate",
+   "url": "https://thebridgeofwisdom.co.uk/verify.php?lang=en",
+   "facts": "Every certificate issued is published for verification. Enter the full certificate number exactly as printed, or scan the QR code on the certificate."
+  },
+  {
+   "id": "trust-pillars",
+   "title": "Why trust our certification",
+   "url": "https://thebridgeofwisdom.co.uk/",
+   "facts": "Four pillars: Sharia authority (the Sharia and Advisory Board reviews every file and signs off each decision); on-site audits (site visits covering raw materials and production lines); ongoing monitoring (periodic reviews throughout the certificate's validity); transparency (documented procedures and published standards)."
+  },
+  {
+   "id": "e-numbers",
+   "title": "Halal guide to E-numbers",
+   "url": "https://thebridgeofwisdom.co.uk/e-numbers.html",
+   "facts": "A guide on the website explaining which food additives are halal, which depend on their source, and where scholars differ, with the reason for each ruling. Do not state the status of any specific E-number in the post; invite people to read the guide."
+  },
+  {
+   "id": "sharia-supervision",
+   "title": "Sharia supervision subscription",
+   "url": "https://thebridgeofwisdom.co.uk/sharia-supervision.html",
+   "facts": "Ongoing supervision by the Sharia and Advisory Board, not a one-off consultation: regular reviews, written rulings, an annual compliance certificate and a Sharia report the company's clients and investors can rely on."
+  },
+  {
+   "id": "fintech-review",
+   "title": "Sharia review of investments, digital assets and fintech",
+   "url": "https://thebridgeofwisdom.co.uk/sharia-review.html",
+   "facts": "Independent review by the Sharia and Advisory Board of a fund, token or financial app, with a written report, the changes needed for compliance, and a compliance certificate once they are made."
+  },
+  {
+   "id": "car-finance",
+   "title": "Islamic car finance contract review",
+   "url": "https://thebridgeofwisdom.co.uk/car-finance.html",
+   "facts": "Buying a car on finance? We review car finance contracts from a Sharia perspective and guide you towards Sharia-compliant terms. Request a quote."
+  },
+  {
+   "id": "home-finance",
+   "title": "Islamic home finance contract review",
+   "url": "https://thebridgeofwisdom.co.uk/home-finance.html",
+   "facts": "Independent Sharia review of Islamic home finance contracts (Ijara, diminishing Musharaka, Murabaha) against AAOIFI standards. Request a quote."
+  },
+  {
+   "id": "nikah-booking",
+   "title": "Book a Nikah",
+   "url": "https://thebridgeofwisdom.co.uk/nikah-booking.html",
+   "facts": "Send the couple's details in advance; we prepare the Nikah contract before the ceremony so the day itself is calm and quick. Documented Islamic marriage contracts at your location or our offices."
+  },
+  {
+   "id": "marriage-divorce",
+   "title": "Marriage & divorce contract services",
+   "url": "https://thebridgeofwisdom.co.uk/marriage-divorce.html",
+   "facts": "Documented Islamic marriage contracts at your location or our offices, couple preparation and support packages, pre-divorce consultation, reconciliation and divorce documentation."
+  },
+  {
+   "id": "pre-marriage-course",
+   "title": "Pre-marriage course with certificate",
+   "url": "https://thebridgeofwisdom.co.uk/pre-marriage-course.html",
+   "facts": "Twelve to fourteen hours bringing together the fiqh of marriage, UK law and the skills of a happy home, taught by the Sharia and Advisory Board in English, Arabic and Urdu, with a certificate."
+  },
+  {
+   "id": "find-a-spouse",
+   "title": "Find a spouse (confidential)",
+   "url": "https://thebridgeofwisdom.co.uk/marriage-match.html",
+   "facts": "A discreet, Sharia-guided service to help Muslims in the UK find a suitable spouse. Your profile is seen only by our team and is never published."
+  },
+  {
+   "id": "islamic-divorce",
+   "title": "Islamic divorce, khul' and faskh application",
+   "url": "https://thebridgeofwisdom.co.uk/islamic-divorce.html",
+   "facts": "Online application. Our Sharia committee handles Islamic divorce cases for Muslims in the UK with care, confidentiality and fairness to both sides, and always tries reconciliation first."
+  },
+  {
+   "id": "islamic-will",
+   "title": "Islamic will writing",
+   "url": "https://thebridgeofwisdom.co.uk/islamic-will.html",
+   "facts": "A will that follows the Islamic shares of inheritance and is valid under the law of England and Wales, reviewed by the Sharia and Advisory Board."
+  },
+  {
+   "id": "family-consultation",
+   "title": "Family consultations",
+   "url": "https://thebridgeofwisdom.co.uk/consultation.html?s=marriage-divorce",
+   "facts": "Confidential family and marriage consultations with the Sharia team, by online video or phone at a time you choose."
+  },
+  {
+   "id": "book-consultation",
+   "title": "Book a consultation",
+   "url": "https://thebridgeofwisdom.co.uk/consultation.html",
+   "facts": "Choose a convenient time for an online video consultation or a phone call with our Sharia team, for individuals and businesses."
+  },
+  {
+   "id": "zakat-calculator",
+   "title": "Zakat calculator",
+   "url": "https://thebridgeofwisdom.co.uk/zakat-calculator.html",
+   "facts": "Free Zakat calculator in pounds sterling for individuals and businesses. Choose a gold or silver Nisab and a lunar or Gregorian year, and get an instant estimate."
+  },
+  {
+   "id": "inheritance-calculator",
+   "title": "Islamic inheritance calculator",
+   "url": "https://thebridgeofwisdom.co.uk/inheritance-calculator.html",
+   "facts": "Islamic inheritance (fara'id) calculator by Dar Manchester: works out each heir's share, including 'awl, radd, exclusion and distant kindred, in pounds sterling."
+  },
+  {
+   "id": "sharia-board",
+   "title": "The Sharia and Advisory Board",
+   "url": "https://thebridgeofwisdom.co.uk/sharia-board.html",
+   "facts": "Qualified scholars specialising in Islamic economics and finance who oversee Halal certification and Sharia consultancy and independently review and approve every opinion and certificate, so every decision rests on sound rulings and recognised standards."
+  },
+  {
+   "id": "dar-ask",
+   "title": "Ask Dar Manchester a question",
+   "url": "https://thebridgeofwisdom.co.uk/dar.php?lang=en&view=ask",
+   "facts": "Dar Manchester for Fatwa & Research gives Sharia rulings on the questions Muslims face in the UK, under the Sharia and Advisory Board. Anyone can send a question through the website."
+  },
+  {
+   "id": "dar-research",
+   "title": "Dar Manchester research and methodology",
+   "url": "https://thebridgeofwisdom.co.uk/dar.php?lang=en&view=research",
+   "facts": "Dar Manchester publishes research alongside its fatwas, grounded in evidence and sensitive to life in the UK, and publishes its fatwa methodology openly."
+  },
+  {
+   "id": "articles",
+   "title": "Articles and guides",
+   "url": "https://thebridgeofwisdom.co.uk/articles.html",
+   "facts": "Clear guides on the website about Halal certification, Zakat for businesses, and Islamic car and home finance contracts."
+  },
+  {
+   "id": "faq",
+   "title": "Frequently asked questions",
+   "url": "https://thebridgeofwisdom.co.uk/faq.html",
+   "facts": "Answers on the website to common questions about Halal certification, certificate validity and verification, Sharia consultancy and contract reviews."
+  },
+  {
+   "id": "track-request",
+   "title": "Track your request",
+   "url": "https://thebridgeofwisdom.co.uk/track.html",
+   "facts": "Clients can follow the progress of their request (certification, consultation or other service) online through the Track Your Request page."
+  },
+  {
+   "id": "prayer-times",
+   "title": "UK prayer times",
+   "url": "https://thebridgeofwisdom.co.uk/",
+   "facts": "The website shows daily prayer times for 16 UK cities (London, Birmingham, Manchester, Bradford, Leeds, Leicester, Liverpool, Sheffield, Bristol, Nottingham, Luton, Blackburn, Cardiff, Glasgow, Edinburgh, Belfast) with Standard or Hanafi Asr."
+  },
+  {
+   "id": "app",
+   "title": "The Bridge of Wisdom app on Google Play",
+   "url": "https://play.google.com/store/apps/details?id=uk.co.thebridgeofwisdom.twa&hl=en",
+   "facts": "Prayer times with adhan notifications, Dar Manchester fatwas, the zakat and inheritance calculators, and booking a Nikah or consultation, all in one app."
+  },
+  {
+   "id": "contact-languages",
+   "title": "Contact us, in three languages",
+   "url": "https://thebridgeofwisdom.co.uk/contact.html",
+   "facts": "Phone and WhatsApp 07727 659397, email Contact@thebridgeofwisdom.co.uk, open 7 days a week. The website is available in English, Arabic and Urdu."
+  }
+ ]
+}
