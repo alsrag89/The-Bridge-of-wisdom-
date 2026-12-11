@@ -1,10 +1,12 @@
 """Render a branded 1080x1350 post image.
 
 Usage: python3 tools/render.py spec.json out.png
-spec.json: {"title": "Arabic headline (use <br> for a line break)",
-            "subtitle": "English subtitle",
+spec.json (one language): {"lang": "ar" | "en",
+            "title": "headline (use <br> for a line break)",
+            "subtitle": "optional short line in the same language",
             "numbered": true|false,
-            "items": [["Arabic line", "English line"], ...]}   # 3 to 6 items
+            "items": ["line", ...]}   # 3 to 6 items
+(older bilingual form still works: no "lang", items as [["Arabic", "English"], ...])
 """
 import asyncio, pathlib, html
 from playwright.async_api import async_playwright
@@ -45,6 +47,15 @@ li .t{{display:flex;flex-direction:column}}
 li .ar{{font-family:{AR};font-weight:600;font-size:34px;line-height:1.35}}
 li .en{{font-family:{EN};font-weight:400;font-size:23px;opacity:.75;direction:ltr;text-align:right}}
 .roomy{{gap:22px}}.roomy li{{padding:24px 26px;grid-template-columns:74px 1fr}}.roomy li b{{width:74px;height:74px;font-size:36px}}.roomy li .ar{{font-size:40px}}.roomy li .en{{font-size:27px}}
+li .one{{font-weight:600;font-size:36px;line-height:1.35}}
+.roomy li .one{{font-size:42px}}
+body.ar h2{{font-family:{AR};direction:rtl}}
+body.ar li .one{{font-family:{AR}}}
+body.en h1{{font-family:{EN};direction:ltr;text-align:left;font-size:72px;line-height:1.15;letter-spacing:-.01em}}
+body.en h2{{text-align:left}}
+body.en .rule{{margin:30px auto 28px 0}}
+body.en li{{direction:ltr}}
+body.en li .one{{font-family:{EN}}}
 .foot{{position:absolute;bottom:58px;left:80px;right:80px;display:flex;justify-content:space-between;font-family:{EN};font-weight:600;font-size:25px;color:#0b3b2e;z-index:2;letter-spacing:.01em}}
 """
 
@@ -65,21 +76,28 @@ FOOT = '<div class="foot"><span>thebridgeofwisdom.co.uk</span><span>WhatsApp 077
 
 def items(rows, numbered=True):
     out = []
-    for i, (ar, en) in enumerate(rows, 1):
+    for i, row in enumerate(rows, 1):
         badge = f'<b>{i}</b>' if numbered else '<b>✓</b>'
-        out.append(f'<li>{badge}<span class="t"><span class="ar">{html.escape(ar)}</span><span class="en">{html.escape(en)}</span></span></li>')
+        if isinstance(row, str):
+            out.append(f'<li>{badge}<span class="t"><span class="one">{html.escape(row)}</span></span></li>')
+        else:
+            ar, en = row
+            out.append(f'<li>{badge}<span class="t"><span class="ar">{html.escape(ar)}</span><span class="en">{html.escape(en)}</span></span></li>')
     cls = ' class="roomy"' if len(rows) <= 4 else ''
     return f'<ul{cls}>' + ''.join(out) + '</ul>'
 
-def page(h1, h2, body):
-    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>
+def page(h1, h2, body, lang='both'):
+    sub = f'<h2>{h2}</h2>' if h2 else ''
+    return f"""<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body class="{lang}">
 <div class="brand"><span class="en">The Bridge of Wisdom</span><span class="ar">جسر الحكمة</span></div>
-<div class="main"><h1>{h1}</h1><h2 style="text-align:right">{h2}</h2><div class="rule"></div>{body}</div>
+<div class="main"><h1>{h1}</h1>{sub}<div class="rule"></div>{body}</div>
 {BRIDGE}{FOOT}</body></html>"""
 
 
 async def render(spec, out):
-    doc = page(spec['title'], html.escape(spec['subtitle']), items([tuple(i) for i in spec['items']], numbered=spec.get('numbered', False)))
+    lang = spec.get('lang', 'both')
+    rows = [i if isinstance(i, str) else tuple(i) for i in spec['items']]
+    doc = page(spec['title'], html.escape(spec.get('subtitle', '')), items(rows, numbered=spec.get('numbered', False)), lang)
     async with async_playwright() as p:
         exe = next((c for c in ('/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser') if pathlib.Path(c).exists()), None)
         b = await p.chromium.launch(**({'executable_path': exe} if exe else {}))
