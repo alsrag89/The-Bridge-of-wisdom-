@@ -1,0 +1,1097 @@
+{
+ "note": "One entry per date (Europe/London). topic = id in topics.json; image already designed.",
+ "days": {
+  "2026-12-17": {
+   "topic": "verify-certificate",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-17-verify-certificate-en-copper.jpg"
+  },
+  "2026-12-18": {
+   "topic": "trust-pillars",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-18-trust-pillars-ar-terracotta.jpg"
+  },
+  "2026-12-19": {
+   "topic": "e-numbers",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-19-e-numbers-en-plum.jpg"
+  },
+  "2026-12-20": {
+   "topic": "sharia-supervision",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-20-sharia-supervision-ar-teal.jpg"
+  },
+  "2026-12-21": {
+   "topic": "fintech-review",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-21-fintech-review-en-indigo.jpg"
+  },
+  "2026-12-22": {
+   "topic": "car-finance",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-22-car-finance-ar-classic.jpg"
+  },
+  "2026-12-23": {
+   "topic": "home-finance",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-23-home-finance-en-geometric.jpg"
+  },
+  "2026-12-24": {
+   "topic": "nikah-booking",
+   "lang": "ar",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-24-nikah-booking-ar-editorial.jpg"
+  },
+  "2026-12-25": {
+   "topic": "marriage-divorce",
+   "lang": "en",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-25-marriage-divorce-en-goldsplit.jpg"
+  },
+  "2026-12-26": {
+   "topic": "pre-marriage-course",
+   "lang": "ar",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-26-pre-marriage-course-ar-archgreen.jpg"
+  },
+  "2026-12-27": {
+   "topic": "find-a-spouse",
+   "lang": "en",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-27-find-a-spouse-en-sage.jpg"
+  },
+  "2026-12-28": {
+   "topic": "islamic-divorce",
+   "lang": "ar",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-28-islamic-divorce-ar-copper.jpg"
+  },
+  "2026-12-29": {
+   "topic": "islamic-will",
+   "lang": "en",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-29-islamic-will-en-terracotta.jpg"
+  },
+  "2026-12-30": {
+   "topic": "family-consultation",
+   "lang": "ar",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-30-family-consultation-ar-plum.jpg"
+  },
+  "2026-12-31": {
+   "topic": "book-consultation",
+   "lang": "en",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2026-12-31-book-consultation-en-teal.jpg"
+  },
+  "2027-01-01": {
+   "topic": "zakat-calculator",
+   "lang": "ar",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-01-zakat-calculator-ar-indigo.jpg"
+  },
+  "2027-01-02": {
+   "topic": "inheritance-calculator",
+   "lang": "en",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-02-inheritance-calculator-en-classic.jpg"
+  },
+  "2027-01-03": {
+   "topic": "sharia-board",
+   "lang": "ar",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-03-sharia-board-ar-geometric.jpg"
+  },
+  "2027-01-04": {
+   "topic": "dar-ask",
+   "lang": "en",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-04-dar-ask-en-editorial.jpg"
+  },
+  "2027-01-05": {
+   "topic": "dar-research",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-05-dar-research-ar-goldsplit.jpg"
+  },
+  "2027-01-06": {
+   "topic": "articles",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-06-articles-en-archgreen.jpg"
+  },
+  "2027-01-07": {
+   "topic": "faq",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-07-faq-ar-sage.jpg"
+  },
+  "2027-01-08": {
+   "topic": "track-request",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-08-track-request-en-copper.jpg"
+  },
+  "2027-01-09": {
+   "topic": "prayer-times",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-09-prayer-times-ar-terracotta.jpg"
+  },
+  "2027-01-10": {
+   "topic": "app",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-10-app-en-plum.jpg"
+  },
+  "2027-01-11": {
+   "topic": "contact-languages",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-11-contact-languages-ar-teal.jpg"
+  },
+  "2027-01-12": {
+   "topic": "certificate-types",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-12-certificate-types-en-indigo.jpg"
+  },
+  "2027-01-13": {
+   "topic": "about",
+   "lang": "ar",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-13-about-ar-geometric.jpg"
+  },
+  "2027-01-14": {
+   "topic": "sharia-consultancy",
+   "lang": "en",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-14-sharia-consultancy-en-editorial.jpg"
+  },
+  "2027-01-15": {
+   "topic": "halal-certification",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-15-halal-certification-ar-goldsplit.jpg"
+  },
+  "2027-01-16": {
+   "topic": "certification-stages",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-16-certification-stages-en-archgreen.jpg"
+  },
+  "2027-01-17": {
+   "topic": "apply-online",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-17-apply-online-ar-sage.jpg"
+  },
+  "2027-01-18": {
+   "topic": "sectors",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-18-sectors-en-copper.jpg"
+  },
+  "2027-01-19": {
+   "topic": "verify-certificate",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-19-verify-certificate-ar-terracotta.jpg"
+  },
+  "2027-01-20": {
+   "topic": "trust-pillars",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-20-trust-pillars-en-plum.jpg"
+  },
+  "2027-01-21": {
+   "topic": "e-numbers",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-21-e-numbers-ar-teal.jpg"
+  },
+  "2027-01-22": {
+   "topic": "sharia-supervision",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-22-sharia-supervision-en-indigo.jpg"
+  },
+  "2027-01-23": {
+   "topic": "fintech-review",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-23-fintech-review-ar-classic.jpg"
+  },
+  "2027-01-24": {
+   "topic": "car-finance",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-24-car-finance-en-geometric.jpg"
+  },
+  "2027-01-25": {
+   "topic": "home-finance",
+   "lang": "ar",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-25-home-finance-ar-editorial.jpg"
+  },
+  "2027-01-26": {
+   "topic": "nikah-booking",
+   "lang": "en",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-26-nikah-booking-en-goldsplit.jpg"
+  },
+  "2027-01-27": {
+   "topic": "marriage-divorce",
+   "lang": "ar",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-27-marriage-divorce-ar-archgreen.jpg"
+  },
+  "2027-01-28": {
+   "topic": "pre-marriage-course",
+   "lang": "en",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-28-pre-marriage-course-en-sage.jpg"
+  },
+  "2027-01-29": {
+   "topic": "find-a-spouse",
+   "lang": "ar",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-29-find-a-spouse-ar-copper.jpg"
+  },
+  "2027-01-30": {
+   "topic": "islamic-divorce",
+   "lang": "en",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-30-islamic-divorce-en-terracotta.jpg"
+  },
+  "2027-01-31": {
+   "topic": "islamic-will",
+   "lang": "ar",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-01-31-islamic-will-ar-plum.jpg"
+  },
+  "2027-02-01": {
+   "topic": "family-consultation",
+   "lang": "en",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-01-family-consultation-en-teal.jpg"
+  },
+  "2027-02-02": {
+   "topic": "book-consultation",
+   "lang": "ar",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-02-book-consultation-ar-indigo.jpg"
+  },
+  "2027-02-03": {
+   "topic": "zakat-calculator",
+   "lang": "en",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-03-zakat-calculator-en-classic.jpg"
+  },
+  "2027-02-04": {
+   "topic": "inheritance-calculator",
+   "lang": "ar",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-04-inheritance-calculator-ar-geometric.jpg"
+  },
+  "2027-02-05": {
+   "topic": "sharia-board",
+   "lang": "en",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-05-sharia-board-en-editorial.jpg"
+  },
+  "2027-02-06": {
+   "topic": "dar-ask",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-06-dar-ask-ar-goldsplit.jpg"
+  },
+  "2027-02-07": {
+   "topic": "dar-research",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-07-dar-research-en-archgreen.jpg"
+  },
+  "2027-02-08": {
+   "topic": "articles",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-08-articles-ar-sage.jpg"
+  },
+  "2027-02-09": {
+   "topic": "faq",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-09-faq-en-copper.jpg"
+  },
+  "2027-02-10": {
+   "topic": "track-request",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-10-track-request-ar-terracotta.jpg"
+  },
+  "2027-02-11": {
+   "topic": "prayer-times",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-11-prayer-times-en-plum.jpg"
+  },
+  "2027-02-12": {
+   "topic": "app",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-12-app-ar-teal.jpg"
+  },
+  "2027-02-13": {
+   "topic": "contact-languages",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-13-contact-languages-en-indigo.jpg"
+  },
+  "2027-02-14": {
+   "topic": "certificate-types",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-14-certificate-types-ar-classic.jpg"
+  },
+  "2027-02-15": {
+   "topic": "about",
+   "lang": "en",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-15-about-en-editorial.jpg"
+  },
+  "2027-02-16": {
+   "topic": "sharia-consultancy",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-16-sharia-consultancy-ar-goldsplit.jpg"
+  },
+  "2027-02-17": {
+   "topic": "halal-certification",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-17-halal-certification-en-archgreen.jpg"
+  },
+  "2027-02-18": {
+   "topic": "certification-stages",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-18-certification-stages-ar-sage.jpg"
+  },
+  "2027-02-19": {
+   "topic": "apply-online",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-19-apply-online-en-copper.jpg"
+  },
+  "2027-02-20": {
+   "topic": "sectors",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-20-sectors-ar-terracotta.jpg"
+  },
+  "2027-02-21": {
+   "topic": "verify-certificate",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-21-verify-certificate-en-plum.jpg"
+  },
+  "2027-02-22": {
+   "topic": "trust-pillars",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-22-trust-pillars-ar-teal.jpg"
+  },
+  "2027-02-23": {
+   "topic": "e-numbers",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-23-e-numbers-en-indigo.jpg"
+  },
+  "2027-02-24": {
+   "topic": "sharia-supervision",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-24-sharia-supervision-ar-classic.jpg"
+  },
+  "2027-02-25": {
+   "topic": "fintech-review",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-25-fintech-review-en-geometric.jpg"
+  },
+  "2027-02-26": {
+   "topic": "car-finance",
+   "lang": "ar",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-26-car-finance-ar-editorial.jpg"
+  },
+  "2027-02-27": {
+   "topic": "home-finance",
+   "lang": "en",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-27-home-finance-en-goldsplit.jpg"
+  },
+  "2027-02-28": {
+   "topic": "nikah-booking",
+   "lang": "ar",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-02-28-nikah-booking-ar-archgreen.jpg"
+  },
+  "2027-03-01": {
+   "topic": "marriage-divorce",
+   "lang": "en",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-01-marriage-divorce-en-sage.jpg"
+  },
+  "2027-03-02": {
+   "topic": "pre-marriage-course",
+   "lang": "ar",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-02-pre-marriage-course-ar-copper.jpg"
+  },
+  "2027-03-03": {
+   "topic": "find-a-spouse",
+   "lang": "en",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-03-find-a-spouse-en-terracotta.jpg"
+  },
+  "2027-03-04": {
+   "topic": "islamic-divorce",
+   "lang": "ar",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-04-islamic-divorce-ar-plum.jpg"
+  },
+  "2027-03-05": {
+   "topic": "islamic-will",
+   "lang": "en",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-05-islamic-will-en-teal.jpg"
+  },
+  "2027-03-06": {
+   "topic": "family-consultation",
+   "lang": "ar",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-06-family-consultation-ar-indigo.jpg"
+  },
+  "2027-03-07": {
+   "topic": "book-consultation",
+   "lang": "en",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-07-book-consultation-en-classic.jpg"
+  },
+  "2027-03-08": {
+   "topic": "zakat-calculator",
+   "lang": "ar",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-08-zakat-calculator-ar-geometric.jpg"
+  },
+  "2027-03-09": {
+   "topic": "inheritance-calculator",
+   "lang": "en",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-09-inheritance-calculator-en-editorial.jpg"
+  },
+  "2027-03-10": {
+   "topic": "sharia-board",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-10-sharia-board-ar-goldsplit.jpg"
+  },
+  "2027-03-11": {
+   "topic": "dar-ask",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-11-dar-ask-en-archgreen.jpg"
+  },
+  "2027-03-12": {
+   "topic": "dar-research",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-12-dar-research-ar-sage.jpg"
+  },
+  "2027-03-13": {
+   "topic": "articles",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-13-articles-en-copper.jpg"
+  },
+  "2027-03-14": {
+   "topic": "faq",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-14-faq-ar-terracotta.jpg"
+  },
+  "2027-03-15": {
+   "topic": "track-request",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-15-track-request-en-plum.jpg"
+  },
+  "2027-03-16": {
+   "topic": "prayer-times",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-16-prayer-times-ar-teal.jpg"
+  },
+  "2027-03-17": {
+   "topic": "app",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-17-app-en-indigo.jpg"
+  },
+  "2027-03-18": {
+   "topic": "contact-languages",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-18-contact-languages-ar-classic.jpg"
+  },
+  "2027-03-19": {
+   "topic": "certificate-types",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-19-certificate-types-en-geometric.jpg"
+  },
+  "2027-03-20": {
+   "topic": "about",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-20-about-ar-goldsplit.jpg"
+  },
+  "2027-03-21": {
+   "topic": "sharia-consultancy",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-21-sharia-consultancy-en-archgreen.jpg"
+  },
+  "2027-03-22": {
+   "topic": "halal-certification",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-22-halal-certification-ar-sage.jpg"
+  },
+  "2027-03-23": {
+   "topic": "certification-stages",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-23-certification-stages-en-copper.jpg"
+  },
+  "2027-03-24": {
+   "topic": "apply-online",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-24-apply-online-ar-terracotta.jpg"
+  },
+  "2027-03-25": {
+   "topic": "sectors",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-25-sectors-en-plum.jpg"
+  },
+  "2027-03-26": {
+   "topic": "verify-certificate",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-26-verify-certificate-ar-teal.jpg"
+  },
+  "2027-03-27": {
+   "topic": "trust-pillars",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-27-trust-pillars-en-indigo.jpg"
+  },
+  "2027-03-28": {
+   "topic": "e-numbers",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-28-e-numbers-ar-classic.jpg"
+  },
+  "2027-03-29": {
+   "topic": "sharia-supervision",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-29-sharia-supervision-en-geometric.jpg"
+  },
+  "2027-03-30": {
+   "topic": "fintech-review",
+   "lang": "ar",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-30-fintech-review-ar-editorial.jpg"
+  },
+  "2027-03-31": {
+   "topic": "car-finance",
+   "lang": "en",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-03-31-car-finance-en-goldsplit.jpg"
+  },
+  "2027-04-01": {
+   "topic": "home-finance",
+   "lang": "ar",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-01-home-finance-ar-archgreen.jpg"
+  },
+  "2027-04-02": {
+   "topic": "nikah-booking",
+   "lang": "en",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-02-nikah-booking-en-sage.jpg"
+  },
+  "2027-04-03": {
+   "topic": "marriage-divorce",
+   "lang": "ar",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-03-marriage-divorce-ar-copper.jpg"
+  },
+  "2027-04-04": {
+   "topic": "pre-marriage-course",
+   "lang": "en",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-04-pre-marriage-course-en-terracotta.jpg"
+  },
+  "2027-04-05": {
+   "topic": "find-a-spouse",
+   "lang": "ar",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-05-find-a-spouse-ar-plum.jpg"
+  },
+  "2027-04-06": {
+   "topic": "islamic-divorce",
+   "lang": "en",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-06-islamic-divorce-en-teal.jpg"
+  },
+  "2027-04-07": {
+   "topic": "islamic-will",
+   "lang": "ar",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-07-islamic-will-ar-indigo.jpg"
+  },
+  "2027-04-08": {
+   "topic": "family-consultation",
+   "lang": "en",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-08-family-consultation-en-classic.jpg"
+  },
+  "2027-04-09": {
+   "topic": "book-consultation",
+   "lang": "ar",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-09-book-consultation-ar-geometric.jpg"
+  },
+  "2027-04-10": {
+   "topic": "zakat-calculator",
+   "lang": "en",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-10-zakat-calculator-en-editorial.jpg"
+  },
+  "2027-04-11": {
+   "topic": "inheritance-calculator",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-11-inheritance-calculator-ar-goldsplit.jpg"
+  },
+  "2027-04-12": {
+   "topic": "sharia-board",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-12-sharia-board-en-archgreen.jpg"
+  },
+  "2027-04-13": {
+   "topic": "dar-ask",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-13-dar-ask-ar-sage.jpg"
+  },
+  "2027-04-14": {
+   "topic": "dar-research",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-14-dar-research-en-copper.jpg"
+  },
+  "2027-04-15": {
+   "topic": "articles",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-15-articles-ar-terracotta.jpg"
+  },
+  "2027-04-16": {
+   "topic": "faq",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-16-faq-en-plum.jpg"
+  },
+  "2027-04-17": {
+   "topic": "track-request",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-17-track-request-ar-teal.jpg"
+  },
+  "2027-04-18": {
+   "topic": "prayer-times",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-18-prayer-times-en-indigo.jpg"
+  },
+  "2027-04-19": {
+   "topic": "app",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-19-app-ar-classic.jpg"
+  },
+  "2027-04-20": {
+   "topic": "contact-languages",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-20-contact-languages-en-geometric.jpg"
+  },
+  "2027-04-21": {
+   "topic": "certificate-types",
+   "lang": "ar",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-21-certificate-types-ar-editorial.jpg"
+  },
+  "2027-04-22": {
+   "topic": "about",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-22-about-en-archgreen.jpg"
+  },
+  "2027-04-23": {
+   "topic": "sharia-consultancy",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-23-sharia-consultancy-ar-sage.jpg"
+  },
+  "2027-04-24": {
+   "topic": "halal-certification",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-24-halal-certification-en-copper.jpg"
+  },
+  "2027-04-25": {
+   "topic": "certification-stages",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-25-certification-stages-ar-terracotta.jpg"
+  },
+  "2027-04-26": {
+   "topic": "apply-online",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-26-apply-online-en-plum.jpg"
+  },
+  "2027-04-27": {
+   "topic": "sectors",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-27-sectors-ar-teal.jpg"
+  },
+  "2027-04-28": {
+   "topic": "verify-certificate",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-28-verify-certificate-en-indigo.jpg"
+  },
+  "2027-04-29": {
+   "topic": "trust-pillars",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-29-trust-pillars-ar-classic.jpg"
+  },
+  "2027-04-30": {
+   "topic": "e-numbers",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-04-30-e-numbers-en-geometric.jpg"
+  },
+  "2027-05-01": {
+   "topic": "sharia-supervision",
+   "lang": "ar",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-01-sharia-supervision-ar-editorial.jpg"
+  },
+  "2027-05-02": {
+   "topic": "fintech-review",
+   "lang": "en",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-02-fintech-review-en-goldsplit.jpg"
+  },
+  "2027-05-03": {
+   "topic": "car-finance",
+   "lang": "ar",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-03-car-finance-ar-archgreen.jpg"
+  },
+  "2027-05-04": {
+   "topic": "home-finance",
+   "lang": "en",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-04-home-finance-en-sage.jpg"
+  },
+  "2027-05-05": {
+   "topic": "nikah-booking",
+   "lang": "ar",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-05-nikah-booking-ar-copper.jpg"
+  },
+  "2027-05-06": {
+   "topic": "marriage-divorce",
+   "lang": "en",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-06-marriage-divorce-en-terracotta.jpg"
+  },
+  "2027-05-07": {
+   "topic": "pre-marriage-course",
+   "lang": "ar",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-07-pre-marriage-course-ar-plum.jpg"
+  },
+  "2027-05-08": {
+   "topic": "find-a-spouse",
+   "lang": "en",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-08-find-a-spouse-en-teal.jpg"
+  },
+  "2027-05-09": {
+   "topic": "islamic-divorce",
+   "lang": "ar",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-09-islamic-divorce-ar-indigo.jpg"
+  },
+  "2027-05-10": {
+   "topic": "islamic-will",
+   "lang": "en",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-10-islamic-will-en-classic.jpg"
+  },
+  "2027-05-11": {
+   "topic": "family-consultation",
+   "lang": "ar",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-11-family-consultation-ar-geometric.jpg"
+  },
+  "2027-05-12": {
+   "topic": "book-consultation",
+   "lang": "en",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-12-book-consultation-en-editorial.jpg"
+  },
+  "2027-05-13": {
+   "topic": "zakat-calculator",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-13-zakat-calculator-ar-goldsplit.jpg"
+  },
+  "2027-05-14": {
+   "topic": "inheritance-calculator",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-14-inheritance-calculator-en-archgreen.jpg"
+  },
+  "2027-05-15": {
+   "topic": "sharia-board",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-15-sharia-board-ar-sage.jpg"
+  },
+  "2027-05-16": {
+   "topic": "dar-ask",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-16-dar-ask-en-copper.jpg"
+  },
+  "2027-05-17": {
+   "topic": "dar-research",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-17-dar-research-ar-terracotta.jpg"
+  },
+  "2027-05-18": {
+   "topic": "articles",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-18-articles-en-plum.jpg"
+  },
+  "2027-05-19": {
+   "topic": "faq",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-19-faq-ar-teal.jpg"
+  },
+  "2027-05-20": {
+   "topic": "track-request",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-20-track-request-en-indigo.jpg"
+  },
+  "2027-05-21": {
+   "topic": "prayer-times",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-21-prayer-times-ar-classic.jpg"
+  },
+  "2027-05-22": {
+   "topic": "app",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-22-app-en-geometric.jpg"
+  },
+  "2027-05-23": {
+   "topic": "contact-languages",
+   "lang": "ar",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-23-contact-languages-ar-editorial.jpg"
+  },
+  "2027-05-24": {
+   "topic": "certificate-types",
+   "lang": "en",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-24-certificate-types-en-goldsplit.jpg"
+  },
+  "2027-05-25": {
+   "topic": "about",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-25-about-ar-sage.jpg"
+  },
+  "2027-05-26": {
+   "topic": "sharia-consultancy",
+   "lang": "en",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-26-sharia-consultancy-en-copper.jpg"
+  },
+  "2027-05-27": {
+   "topic": "halal-certification",
+   "lang": "ar",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-27-halal-certification-ar-terracotta.jpg"
+  },
+  "2027-05-28": {
+   "topic": "certification-stages",
+   "lang": "en",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-28-certification-stages-en-plum.jpg"
+  },
+  "2027-05-29": {
+   "topic": "apply-online",
+   "lang": "ar",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-29-apply-online-ar-teal.jpg"
+  },
+  "2027-05-30": {
+   "topic": "sectors",
+   "lang": "en",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-30-sectors-en-indigo.jpg"
+  },
+  "2027-05-31": {
+   "topic": "verify-certificate",
+   "lang": "ar",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-05-31-verify-certificate-ar-classic.jpg"
+  },
+  "2027-06-01": {
+   "topic": "trust-pillars",
+   "lang": "en",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-01-trust-pillars-en-geometric.jpg"
+  },
+  "2027-06-02": {
+   "topic": "e-numbers",
+   "lang": "ar",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-02-e-numbers-ar-editorial.jpg"
+  },
+  "2027-06-03": {
+   "topic": "sharia-supervision",
+   "lang": "en",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-03-sharia-supervision-en-goldsplit.jpg"
+  },
+  "2027-06-04": {
+   "topic": "fintech-review",
+   "lang": "ar",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-04-fintech-review-ar-archgreen.jpg"
+  },
+  "2027-06-05": {
+   "topic": "car-finance",
+   "lang": "en",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-05-car-finance-en-sage.jpg"
+  },
+  "2027-06-06": {
+   "topic": "home-finance",
+   "lang": "ar",
+   "style": "copper",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-06-home-finance-ar-copper.jpg"
+  },
+  "2027-06-07": {
+   "topic": "nikah-booking",
+   "lang": "en",
+   "style": "terracotta",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-07-nikah-booking-en-terracotta.jpg"
+  },
+  "2027-06-08": {
+   "topic": "marriage-divorce",
+   "lang": "ar",
+   "style": "plum",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-08-marriage-divorce-ar-plum.jpg"
+  },
+  "2027-06-09": {
+   "topic": "pre-marriage-course",
+   "lang": "en",
+   "style": "teal",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-09-pre-marriage-course-en-teal.jpg"
+  },
+  "2027-06-10": {
+   "topic": "find-a-spouse",
+   "lang": "ar",
+   "style": "indigo",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-10-find-a-spouse-ar-indigo.jpg"
+  },
+  "2027-06-11": {
+   "topic": "islamic-divorce",
+   "lang": "en",
+   "style": "classic",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-11-islamic-divorce-en-classic.jpg"
+  },
+  "2027-06-12": {
+   "topic": "islamic-will",
+   "lang": "ar",
+   "style": "geometric",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-12-islamic-will-ar-geometric.jpg"
+  },
+  "2027-06-13": {
+   "topic": "family-consultation",
+   "lang": "en",
+   "style": "editorial",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-13-family-consultation-en-editorial.jpg"
+  },
+  "2027-06-14": {
+   "topic": "book-consultation",
+   "lang": "ar",
+   "style": "goldsplit",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-14-book-consultation-ar-goldsplit.jpg"
+  },
+  "2027-06-15": {
+   "topic": "zakat-calculator",
+   "lang": "en",
+   "style": "archgreen",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-15-zakat-calculator-en-archgreen.jpg"
+  },
+  "2027-06-16": {
+   "topic": "inheritance-calculator",
+   "lang": "ar",
+   "style": "sage",
+   "image": "https://raw.githubusercontent.com/alsrag89/The-Bridge-of-wisdom-/main/images/daily/2027-06-16-inheritance-calculator-ar-sage.jpg"
+  }
+ }
+}
